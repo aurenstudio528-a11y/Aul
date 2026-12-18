@@ -151,3 +151,35 @@ body {
     font-size: 23px;
   }
 }
+
+.instructions {
+  padding: 20px;
+  margin-bottom: 28px;
+  background: #191919;
+  border: 1px solid #303030;
+  border-radius: 12px;
+}
+
+.instructions h2 {
+  font-size: 16px;
+  margin-bottom: 18px;
+}
+
+.instructions p {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #aaa;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.instructions p:last-child {
+  margin-bottom: 0;
+}
+
+.instructions span {
+  color: #ed2444;
+  font-weight: 700;
+}
