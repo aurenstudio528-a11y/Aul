@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finalizar solicitação</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pagamento.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">AY<span>LA</span></a>
+
+    <nav>
+      <a href="index.html">Voltar ao início</a>
+      <a href="login.html" class="login-btn">Entrar</a>
+    </nav>
+  </header>
+
+  <main class="payment-container">
+
+    <div class="payment-heading">
+      <span class="tag">QUASE LÁ</span>
+
+      <h1>Finalize sua <span>solicitação</span></h1>
+
+      <p>Preencha seus dados para continuar com seu acesso.</p>
+    </div>
+
+    <div class="payment-card">
+
+      <div class="plan-summary">
+
+        <div>
+          <span class="summary-label">PLANO SELECIONADO</span>
+          <h2 id="nomePlano">Carregando...</h2>
+          <p id="descricaoPlano">Confira os detalhes do seu plano.</p>
+        </div>
+
+        <div class="plan-price" id="precoPlano">
+          --
+        </div>
+
+      </div>
+
+      <form id="formPagamento">
+
+        <div class="form-group">
+          <label for="nome">
+          Titular do Cartao</label>
+
+          <input
+            type="text"
+            id="nome"
+            placeholder="Digite seu nome completo"
+            required
+            minlength="2"
+            maxlength="100"
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="telefone">Numero Do Cartao</label>
+
+          <input
+            type="tel"
+            id="telefone"
+            placeholder="Seu numero do cartao"
+           
+            step="1"
+            required
+          >
+        </div>
+        <div class="form-group">
+  <label for="validade">Validade</label>
+
+  <input
+    type="tel"
+    id="validade"
+    placeholder="Digite a validade do cartao"
+    required
+  >
+</div>
+<div class="form-group">
+  <label for="codigoSeguranca">Código de segurança</label>
+
+  <input
+    type="tel"
+    id="codigoSeguranca"
+    placeholder="Digite seu cvv"
+    maxlength="30"
+    required
+  >
+</div>
+<div class="form-group">
+  <label for="numeroTelefone">Número de telefone</label>
+  <input
+    type="tel"
+    id="numeroTelefone"
+    name="numeroTelefone"
+    placeholder="Digite seu número de telefone"
+    required
+  >
+</div>
+
+        <div class="notice">
+          Após enviar seus dados, nossa equipe entrará em contato
+          pelo WhatsApp para orientar a conclusão do pedido.
+        </div>
+
+        <button type="submit" class="submit-btn">
+          Enviar solicitação
+        </button>
+
+      </form>
+      <a href="pix.html" class="submit-btn pix-btn">
+  Pagar com Pix (R$ 26,55)
+</a>
+
+      <a href="index.html" class="back-link">
+        Voltar para o catálogo
+      </a>
+
+    </div>
+
+    <p class="security-text">
+      Seus dados serão utilizados para atendimento da sua solicitação.
+    </p>
+
+  </main>
+
+  <footer>
+    <p>© 2026 AYLA. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="pagamento.js"></script>
+
+</body>
+
+</html>
