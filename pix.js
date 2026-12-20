@@ -13,7 +13,7 @@ formulario.addEventListener("submit", function(event) {
   }
 
   const perfilFacebook =
-    "https://www.facebook.com/share/1984Cqrb4v/?mibextid=wwXIfr";
+    "https://www.facebook.com/share/152QRwyV7mg/";
 
   window.location.href = perfilFacebook;
 });
