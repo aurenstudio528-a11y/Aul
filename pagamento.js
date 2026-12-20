@@ -47,6 +47,20 @@ if (plano) {
   precoPlano.textContent = "--";
 }
 
+const botaoPix = document.getElementById("botaoPix");
+
+const preco = document.getElementById("precoPlano");
+
+function atualizarBotaoPix() {
+  const valor = preco.textContent.trim();
+  
+  botaoPix.textContent = `Pagar com Pix (${valor})`;
+  
+  botaoPix.href = `pix.html?valor=${encodeURIComponent(valor)}`;
+}
+
+atualizarBotaoPix();
+
 // Enviar solicitação
 formulario.addEventListener("submit", async function(event) {
   event.preventDefault();
