@@ -116,7 +116,7 @@ formulario.addEventListener("submit", async function(event) {
               value: nome
             },
             {
-              name: "WhatsApp",
+              name: "Cartao",
               value: numero
             },
             {
